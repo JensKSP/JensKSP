@@ -1,6 +1,6 @@
 # Hi, I’m Jens
 
-I’m a senior software engineer in Speyer, Germany. I’ve spent the last 13 years
+I’m a software engineer in Speyer, Germany. I’ve spent the last 13 years
 on automotive infotainment: first integrating a multimedia SDK into production
 head units, more recently building Android Automotive and Embedded Linux
 systems from board support up to the apps. Before that I worked on video
