@@ -39,7 +39,7 @@ So the agent can trace a fault down to the ROM code and the GAL logic, and tell
 you where to connect the scope or logic analyzer. I built it with Codex and Claude Code.
 
 [Open the workbench](https://twgs-workbench.koehler-speyer.de/) ·
-[Connect your agent](https://github.com/JensKSP/transwarp-gs-workbench/blob/main/docs/manual.md#rest-api-and-mcp)
+[Connect your agent](https://github.com/JensKSP/transwarp-gs-workbench#connect-your-ai-agent)
 
 ## More experiments
 
