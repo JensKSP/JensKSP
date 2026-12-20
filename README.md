@@ -31,14 +31,15 @@ at 4K. In SuperTuxKart, the game rendered 835 instead of 492 frames per second
 
 ### [TransWarp GS Workbench](https://github.com/JensKSP/transwarp-gs-workbench)
 
-A repair workbench for the TransWarp GS, a 1989 accelerator card for the
-Apple IIgs. Pick any of its 169 parts or 516 nets, and the workbench shows it on
-five board photos, in the schematic and in a connection graph. It also runs in
-Chrome 49 and Firefox 52, the last browsers for Windows XP. I built it with
-Codex and Claude Code.
+Point an AI agent like Claude or Codex at this workbench, and it helps you find
+and fix faults on a TransWarp GS, a 1989 accelerator card for the Apple IIgs.
+Its MCP server gives the agent all 169 parts and 516 nets with probe points on
+the board photos, and the workbench links to the ROM images and GAL equations.
+So the agent can trace a fault down to the ROM code and the GAL logic, and tell
+you where to connect the scope or logic analyzer. I built it with Codex and Claude Code.
 
 [Open the workbench](https://twgs-workbench.koehler-speyer.de/) ·
-[Read the guide](https://github.com/JensKSP/transwarp-gs-workbench/blob/main/docs/manual.md)
+[Connect your agent](https://github.com/JensKSP/transwarp-gs-workbench/blob/main/docs/manual.md#rest-api-and-mcp)
 
 ## More experiments
 
