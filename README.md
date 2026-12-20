@@ -9,7 +9,7 @@ streaming for IP cameras.
 In my own projects I enjoy taking an idea from a first prototype to a release
 someone can install.
 
-## Two projects to try
+## Three projects to try
 
 ### [KritzelGuess](https://github.com/JensKSP/kritzelguess)
 
@@ -28,6 +28,17 @@ at 4K. In SuperTuxKart, the game rendered 835 instead of 492 frames per second
 
 [Try the alpha](https://jensksp.github.io/kwin-effect-upscale/) ·
 [See the measurements](https://github.com/JensKSP/kwin-effect-upscale/blob/master/doc/game-testing.md#measured)
+
+### [TransWarp GS Workbench](https://github.com/JensKSP/transwarp-gs-workbench)
+
+A repair workbench for the TransWarp GS, a 1989 accelerator card for the
+Apple IIgs. Pick any of its 169 parts or 516 nets, and the workbench shows it on
+five board photos, in the schematic and in a connection graph. It also runs in
+Chrome 49 and Firefox 52, the last browsers for Windows XP. I built it with
+Codex and Claude Code.
+
+[Open the workbench](https://twgs-workbench.koehler-speyer.de/) ·
+[Read the guide](https://github.com/JensKSP/transwarp-gs-workbench/blob/main/docs/manual.md)
 
 ## More experiments
 
